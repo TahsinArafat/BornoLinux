@@ -1,7 +1,8 @@
 #![deny(unsafe_op_in_unsafe_fn)]
 
-//! Private scalar-only ABI between the IBus translation unit and the
-//! platform-neutral Linux editor session. See adapters/ibus/borno_abi.h.
+//! Private scalar-only ABI between Direct GTK4 and the portable sessions.
+//! Historical symbol names do not link or register IBus.
+//! See adapters/shared/borno_abi.h.
 
 use borno_linux::{Action, Focus, InputContext, KeyAction, KeyEvent, Layout, Modifiers, Update};
 use std::{
@@ -9,6 +10,8 @@ use std::{
     panic::{catch_unwind, AssertUnwindSafe},
     ptr,
 };
+
+mod suggestions;
 
 const PREEDIT: u32 = 1;
 const CLEAR: u32 = 2;
@@ -39,6 +42,7 @@ pub struct BornoIbusSession {
     engine: InputContext,
     text: Option<CString>,
     poisoned: bool,
+    candidates: suggestions::Candidates,
 }
 
 impl BornoIbusSession {
@@ -52,6 +56,7 @@ impl BornoIbusSession {
         // an incompletely mutated draft.
         let result = catch_unwind(AssertUnwindSafe(|| {
             let update = operation(&mut self.engine);
+            self.candidates.invalidate_changed(update.revision);
             let (action, text) = match update.action {
                 Action::None => (0, None),
                 Action::ClearPreedit => (CLEAR, None),
@@ -78,6 +83,7 @@ impl BornoIbusSession {
             Ok(Some(update)) => update,
             _ => {
                 self.poisoned = true;
+                self.candidates.invalidate(true);
                 BornoIbusUpdate {
                     action: CLEAR,
                     ..BornoIbusUpdate::idle()
@@ -103,6 +109,7 @@ pub extern "C" fn borno_ibus_session_new(layout: u32) -> *mut BornoIbusSession {
             engine: InputContext::new(layout),
             text: None,
             poisoned: false,
+            candidates: suggestions::Candidates::default(),
         }))
     })
     .unwrap_or(ptr::null_mut())

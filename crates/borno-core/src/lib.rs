@@ -18,7 +18,7 @@ pub enum Profile {
     HostKeys,
     /// Standalone Borno profile: punctuation, digits and literal escape are live.
     Borno,
-    /// Classic iAvro-derived macOS rules, without the original dictionary.
+    /// Avro phonetic rules from the original author's pinned MIT source; no dictionary.
     Avro,
     /// Pinned desktop Khipro Classic state machine.
     KhiproClassic,

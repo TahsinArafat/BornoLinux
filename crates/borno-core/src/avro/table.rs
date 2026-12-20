@@ -1,27 +1,7 @@
-// SPDX-License-Identifier: MPL-1.1
-// Derived 2026-12-19 from the Avro Keyboard for Mac rule data by OmicronLab.
-// Source and derivation: ../../data/avro/NOTICE.md. Do not edit.
-// The contents of these files are subject to the Mozilla Public License
-// Version 1.1 (the "License"); you may not use them except in compliance
-// with the License. You may obtain a copy of the License at
-// https://www.mozilla.org/MPL/1.1/ or in ../../data/avro/MPL-1.1.txt.
-//
-// Software distributed under the License is distributed on an "AS IS"
-// basis, WITHOUT WARRANTY OF ANY KIND, either express or implied. See the
-// License for the specific language governing rights and limitations
-// under the License.
-//
-// The Original Code is the Avro Keyboard for Mac phonetic rule data.
-// The Initial Developer of the Original Code is OmicronLab.
-// Portions created by OmicronLab are Copyright (C) 2014 OmicronLab,
-// as stated in the original Avro Keyboard for Mac credits.
-// All Rights Reserved.
-//
-// Contributor(s): Rifat-Un-Nabi, Sarim Khan, Mehdi Hasan Khan and the
-// credited iAvro contributors; the ImRIzo/iAvro-arm64 maintainers; and
-// Borno contributors (2026 indexed Rust rule table). This notice is
-// specific to the covered data and derived rule table, not a project-wide
-// license for independent Borno software.
+// SPDX-License-Identifier: MIT
+// Rule data Copyright (c) 2021 Mehdi Hasan Khan.
+// Generated solely from the pinned libavrophonetic classic MIT source.
+// See ../../data/avro/LICENSE-MIT.txt and NOTICE.md; do not edit.
 use super::{Condition, Contextual, Pattern, Scope, Side};
 const P0: Pattern = Pattern {
     key: b"$",
@@ -56,18 +36,7 @@ const P5: Pattern = Pattern {
 const P6: Pattern = Pattern {
     key: b".",
     text: "।",
-    contexts: &[
-        Contextual {
-            text: ".",
-            checks: &[
-                Condition {
-                    side: Side::After,
-                    scope: Scope::Number,
-                    invert: false,
-                },
-            ],
-        },
-    ],
+    contexts: &[],
 };
 const P7: Pattern = Pattern {
     key: b"0",
@@ -127,18 +96,7 @@ const P17: Pattern = Pattern {
 const P18: Pattern = Pattern {
     key: b":",
     text: "ঃ",
-    contexts: &[
-        Contextual {
-            text: ":",
-            checks: &[
-                Condition {
-                    side: Side::After,
-                    scope: Scope::Number,
-                    invert: false,
-                },
-            ],
-        },
-    ],
+    contexts: &[],
 };
 const P19: Pattern = Pattern {
     key: b"AZ",

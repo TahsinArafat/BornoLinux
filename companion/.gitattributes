@@ -1,0 +1,3 @@
+# Preserve the exact upstream license bytes, including its two trailing spaces.
+fonts/OFL-1.0.txt -text whitespace=-blank-at-eol
+fonts/*.ttf binary

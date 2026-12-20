@@ -1,0 +1,5 @@
+# Preserve reviewed upstream MIT inputs exactly, including their line endings.
+/crates/borno-core/data/avro/LICENSE-MIT.txt -text
+/crates/borno-core/data/avro/rules_source.go -text
+/crates/borno-core/data/avro/bn_character.go -text
+/crates/borno-core/src/avro/table.rs text eol=lf

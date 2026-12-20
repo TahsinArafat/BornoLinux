@@ -1,0 +1,33 @@
+{
+  "additional_readings": 26000,
+  "considered_types": 61765,
+  "held_out_lexical_coverage": {
+    "token_hits": 229640,
+    "total_tokens": 243860,
+    "total_types": 38375,
+    "type_hits": 27548
+  },
+  "held_out_unique_sentences": 28466,
+  "held_out_unseen_in_training": {
+    "token_hits": 0,
+    "total_tokens": 5907,
+    "total_types": 5790,
+    "type_hits": 0
+  },
+  "license": "CC0-1.0",
+  "pack_bytes": 3111214,
+  "pack_sha256": "60bd5638558cbc8b84c2159a2c149802d4e2e425cff3fe8c0b05a0f4edc0359c",
+  "revision": 1,
+  "roundtrip_base": 59419,
+  "rows": 86000,
+  "source": {
+    "bytes": 131400847,
+    "sha256": "6ac9cc2de1a15c845de32bf6b19f4b59da3527bc80a8369603e56b1c2f456b48",
+    "url": "https://huggingface.co/datasets/fsicoli/common_voice_21_0/resolve/6516e5e8eef5f4dee99f431f502959ac78821909/transcript/bn/validated_sentences.tsv"
+  },
+  "spelling_alternative_base": 581,
+  "train_unique_sentences": 534110,
+  "train_unique_spellings": 201058,
+  "unique_spellings": 60000,
+  "unreachable_types": 1765
+}

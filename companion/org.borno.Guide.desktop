@@ -1,0 +1,21 @@
+[Desktop Entry]
+Type=Application
+Name=Borno Guide
+Name[bn]=বর্ণ নির্দেশিকা
+GenericName=Bangla keyboard guide
+Comment=Practice Bangla layouts and configure Borno
+Exec=borno-guide
+Icon=org.borno.Guide
+Terminal=false
+Categories=Utility;Accessibility;
+Keywords=Bangla;Bengali;Keyboard;IBus;Borno;
+StartupNotify=true
+Actions=Preferences;Setup;
+
+[Desktop Action Preferences]
+Name=Borno Preferences
+Exec=borno-guide --preferences
+
+[Desktop Action Setup]
+Name=Set Up Borno
+Exec=borno-guide --setup

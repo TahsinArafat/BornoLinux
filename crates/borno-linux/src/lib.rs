@@ -187,6 +187,36 @@ impl InputContext {
         self.step(Event::Reset)
     }
 
+    /// Read only a live, locally generated preedit at the current revision.
+    /// No editor/document text crosses this boundary.
+    pub fn suggestion_input(&self) -> Option<(u64, &str, &str)> {
+        if self.focus != Focus::Editable
+            || !matches!(self.layout, Layout::Borno | Layout::Avro | Layout::Khipro)
+        {
+            return None;
+        }
+        let (reading, literal) = self.engine.suggestion_input(self.core_revision)?;
+        Some((self.revision, reading, literal))
+    }
+
+    /// Commit a deliberate candidate only to the same live composition.
+    /// The adapter must first verify focus and a row from its live result.
+    pub fn accept_suggestion(&mut self, revision: u64, replacement: String) -> Update {
+        if self.revision != revision
+            || self.suggestion_input().is_none()
+            || replacement.is_empty()
+            || replacement.len() > 192
+            || replacement.chars().any(char::is_control)
+        {
+            return self.idle();
+        }
+        if matches!(self.step(Event::Enter).action, Action::Commit(_)) {
+            self.update(Action::Commit(replacement), true)
+        } else {
+            self.idle()
+        }
+    }
+
     pub fn handle(&mut self, key: KeyEvent<'_>) -> Update {
         if self.focus != Focus::Editable
             || key.action == KeyAction::Release
