@@ -1,0 +1,286 @@
+# Authored behavioral fixtures: input<TAB>expected. Empty expected values are intentional.
+
+# independent vowels
+o	অ
+a	আ
+A	আ
+i	ই
+I	ঈ
+u	উ
+U	ঊ
+e	এ
+OI	ঐ
+O	ও
+OU	ঔ
+rri	ঋ
+ee	ঈ
+oo	উ
+oI	অঈ
+
+# dependent vowels and vowel boundaries
+ko	ক
+ka	কা
+ki	কি
+kI	কী
+ku	কু
+kU	কূ
+ke	কে
+kOI	কৈ
+kO	কো
+kOU	কৌ
+krri	কৃ
+kee	কী
+koo	কু
+aa	আআ
+boi	বই
+bia	বিআ
+vaia	ভাইয়া
+mua	মুআ
+bhalO	ভালো
+bhalo	ভাল
+gOra	গোরা
+
+# consonants, meaningful case and digraphs
+q	ক
+kh	খ
+gh	ঘ
+Ng	ঙ
+NG	ঞ
+ch	ছ
+jh	ঝ
+T	ট
+Th	ঠ
+D	ড
+Dh	ঢ
+N	ণ
+th	থ
+dh	ধ
+ph	ফ
+v	ভ
+Sh	ষ
+sh	শ
+S	শ
+R	ড়
+Rh	ঢ়
+y	য়
+z	য
+X	ৎ
+TH	ৎ
+x	এক্স
+ng	ং
+ngO	ঙ্গো
+W	ও
+wa	ওয়া
+kwe	ক্বে
+bNg	বঙ
+ponno	পন্ন
+nadi	নাদি
+
+# orthographic joining and reph
+kkh	ক্ষ
+kSh	ক্ষ
+jNG	জ্ঞ
+gg	জ্ঞ
+cch	চ্ছ
+tth	ত্থ
+ddh	দ্ধ
+mbh	ম্ভ
+ngh	ঙ্ঘ
+NTh	ণ্ঠ
+ShT	ষ্ট
+sthan	স্থান
+sphulingo	স্ফুলিঙ্গ
+shikkha	শিক্ষা
+porikkha	পরিক্ষা
+porIkha	পরীখা
+porIkkha	পরীক্ষা
+onko	অঙ্ক
+oncol	অঞ্চল
+bindu	বিন্দু
+mugdho	মুগ্ধ
+muktizuddho	মুক্তিযুদ্ধ
+raShTro	রাষ্ট্র
+swopno	স্বপ্ন
+bishwas	বিশ্বাস
+khyati	খ্যাতি
+dhonyobad	ধন্যবাদ
+dhonnobad	ধন্নবাদ
+prothom	প্রথম
+korrmo	কর্ম
+sorrbo	সর্ব
+borrNo	বর্ণ
+rrk	র্ক
+rr	রর
+kr	ক্র
+bn	বন
+rya	র‍্যা
+prrithibI	পৃথিবী
+mrrito	মৃত
+condro	চন্দ্র
+loRai	লড়াই
+
+# punctuation, signs, and exact Unicode
+ka..	কা।।
+ka...	কা...
+ami, tumi?	আমি, তুমি?
+12.34	১২.৩৪
+9/7	৯/৭
+6$	৬৳
+$$	$
+$%	₹
+ka::	কাঃ
+du::kho	দুঃখ
+ca^d	চাঁদ
+paA	পাঁ
+^`	^
+:`	:
+t``	ৎ
+``	`
+i`	ি
+o`	
+OI`	ৈ
+k,,	ক্
+k,.	ক্‌
+k,..	ক্‍
+k,,kh	ক্খ
+k,,r	ক্র
+k,.r	ক্‌র
+k,..r	ক্‍র
+D./a	ড়া
+ka; khe!	কা; খে!
+khs	খস
+
+# literal and mixed input
+hello\\	hello
+Bangla\\ abar	Bangla আবার
+hello\\\	hello\
+facebook\\-এর	facebook-এর
+ami\	আমি\
+ka\\\\	কা\\
+ami 😃 বাংলা	আমি 😃 বাংলা
+ñক্‍	ñক্‍
+café	চাফé
+
+# Desktop parity extensions, independently authored after diagnosing the stability report.
+udghaTon	উদ্ঘাটন
+polTon	পল্টন
+elD	এল্ড
+Tm	ট্ম
+tTm	তট্ম
+tolkh	তল্খ
+kolgho	কল্ঘ
+dgho	দ্ঘ
+dghrre	দ্ঘ্ররে
+onTh	অন্ঠ
+alD	আল্ড
+ldh	ল্ধ
+lkh	ল্খ
+lgh	ল্ঘ
+lT	ল্ট
+lD	ল্ড
+nTh	ন্ঠ
+dgh	দ্ঘ
+mth	ম্থ
+ksh	ক্শ
+kx	ক্ষ
+oZ	অ্য
+oZar	অ্যার
+mpt	ম্পত
+mply	মপ্ল্য
+Nng	ণ্ণগ
+drompt	দ্রম্পত
+llb	ল্লব
+fll	ফ্লল
+ulgno	উল্গন
+skl	স্ক্ল
+spl	স্প্ল
+kShm	ক্ষ্ম
+kShN	ক্ষ্ণ
+kkhm	ক্ষ্ম
+akxN	আক্ষ্ণ
+udghaTon polTon.	উদ্ঘাটন পল্টন।
+oZar skiPl	অ্যার স্কিপ্ল
+oZar OI!	অ্যার ঐ!
+Borno\\ udghaTon	Borno উদ্ঘাটন
+bhalO polTon 12.34	ভালো পল্টন ১২.৩৪
+
+# v0.2.2 desktop boundaries and Bengali phrases
+St	শত
+Stro	শত্র
+Stt	শত্ত
+stro	স্ত্র
+shtro	শ্ত্র
+Sth	শথ
+olpobiStor	অল্পবিশতর
+lDh	ল্ডহ
+golDh	গল্ডহ
+tolDh	তল্ডহ
+golDhara	গল্ডহারা
+nDh	ন্ডহ
+gonDhi	গন্ডহি
+TTho	ট্টহ
+DDh	ড্ডহ
+sTh	স্টহ
+lTh	ল্টহ
+ldh	ল্ধ
+NDh	ণ্ঢ
+NTh	ণ্ঠ
+nTh	ন্ঠ
+Dhaka	ঢাকা
+Dha	ঢা
+Tha	ঠা
+tth	ত্থ
+book	বুক
+ThaNDA	ঠাণ্ডঁ
+ami bhalO achi, aponi kemon achen?	আমি ভালো আছি, আপনি কেমন আছেন?
+tumi aj kOthay thakO?	তুমি আজ কোথায় থাকো?
+amar nam borrNo.	আমার নাম বর্ণ।
+shubho sokal.	শুভ সকাল।
+Dhaka boRO shohor.	ঢাকা বড়ো শহর।
+bidyaloy	বিদ্যালয়
+shikkharrthI	শিক্ষার্থী
+bishwobidyaloy	বিশ্ববিদ্যালয়
+onuShThan	অনুষ্ঠান
+pustok	পুস্তক
+zuktoborrNo	যুক্তবর্ণ
+prohoson	প্রহসন
+korrmosUci	কর্মসূচি
+sorrbonam	সর্বনাম
+nishcito	নিশ্চিত
+srriShTi	সৃষ্টি
+mrrittika	মৃত্তিকা
+shrriNgkhol	শৃঙ্খল
+protizOgita	প্রতিযোগিতা
+sUcona	সূচনা
+ovibadon	অভিবাদন
+bangladeshi	বাংলাদেশি
+krIRa	ক্রীড়া
+hoThaX	হঠাৎ
+bOIcitryo	বৈচিত্র্য
+sOUndorrzo	সৌন্দর্য
+bondhu	বন্ধু
+smrriti	স্মৃতি
+byokti	ব্যক্তি
+proshno	প্রশ্ন
+shorrto	শর্ত
+gramer manuSh	গ্রামের মানুষ
+ca^der alO.	চাঁদের আলো।
+shreNI	শ্রেণী
+grohoN	গ্রহণ
+somman	সম্মান
+somprIti	সম্প্রীতি
+shroddha	শ্রদ্ধা
+korrmI	কর্মী
+porIkkhar fol.	পরীক্ষার ফল।
+protIkkha	প্রতীক্ষা
+grIShmo	গ্রীষ্ম
+borrSha	বর্ষা
+ashcorrzo	আশ্চর্য
+srrijon	সৃজন
+zOgazOg	যোগাযোগ
+sohoj	সহজ
+bijNGan	বিজ্ঞান
+niyom	নিয়ম
+onubad	অনুবাদ
+onek dhonyobad!	অনেক ধন্যবাদ!
+Borno\\ diye 2026-e bangla likhi.	Borno দিয়ে ২০২৬-এ বাংলা লিখি।
