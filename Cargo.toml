@@ -1,5 +1,5 @@
 [workspace]
-members = ["crates/borno-core", "crates/borno-linux"]
+members = ["crates/borno-core", "crates/borno-linux", "crates/borno-ibus-abi"]
 default-members = ["crates/borno-linux"]
 resolver = "2"
 

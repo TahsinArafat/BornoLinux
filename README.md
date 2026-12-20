@@ -1,9 +1,10 @@
 # Borno for Linux
 
-An offline Bangla input engine in Rust. **This milestone is a command-line
-tool and a library, not an installable desktop keyboard yet.** It has no
-third-party Cargo dependencies, background service, device permissions, or
-network connection. Build with Rust 1.85 or newer.
+An offline Bangla input engine in Rust. It runs as a command-line tool or
+library without any third-party Cargo dependencies, device permissions, or
+network connection. There is a separate **[IBus adapter preview](adapters/ibus/README.md)**;
+the default Rust build doesn't require, install or start IBus. Build with
+Rust 1.85 or newer.
 
 ## Try it
 
@@ -53,6 +54,5 @@ editor sessions. [Source pins and notices](SOURCE-PROVENANCE.md) record the
 reused portable engine and exact layout variants. National is the pinned XKB
 Jatiya variant, not a claim of BDS 1738:2018 certification.
 
-**Next:** an IBus adapter with separate composition per input context, then
-real Wayland/X11 editor tests. Fcitx5, suggestions, settings, and packaging
-are not part of this engine milestone.
+**Next:** test the IBus adapter in real GTK apps on Wayland and X11 before
+packaging it. Fcitx5, suggestions and settings are still separate milestones.

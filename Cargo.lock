@@ -7,6 +7,13 @@ name = "borno-core"
 version = "0.1.0"
 
 [[package]]
+name = "borno-ibus-abi"
+version = "0.1.0"
+dependencies = [
+ "borno-linux",
+]
+
+[[package]]
 name = "borno-linux"
 version = "0.1.0"
 dependencies = [
