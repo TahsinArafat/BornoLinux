@@ -1,7 +1,9 @@
 # Source provenance
 
 Borno Linux is the separate Linux workspace for the Borno keyboard.
-The repository does not choose or grant a new license for first-party source.
+Borno’s first-party source is [GPL-3.0-only](LICENSE). Third-party layout
+data and derived files retain the licenses described below. See the
+[README licensing notes](README.md#license) before redistributing binaries.
 
 ## Pinned portable engine
 
